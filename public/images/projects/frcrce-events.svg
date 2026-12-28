@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="FRCRCE Events platform preview">
+  <rect width="800" height="450" fill="#f7f4ee"/>
+  <rect x="42" y="34" width="716" height="382" rx="12" fill="#ffffff" stroke="#e2ddd3" stroke-width="1.5"/>
+  <rect x="42" y="34" width="716" height="58" rx="12" fill="#1e293b"/>
+  <rect x="42" y="78" width="716" height="14" fill="#1e293b"/>
+  <text x="70" y="69" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">FRCRCE Events</text>
+  <rect x="614" y="50" width="120" height="24" rx="12" fill="#22c55e"/>
+  <text x="674" y="66" text-anchor="middle" fill="#052e16" font-family="monospace" font-size="9.5" font-weight="700">LIVE PREVIEW</text>
+  <!-- Role workflow columns -->
+  <rect x="68" y="118" width="210" height="266" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="86" y="144" fill="#475569" font-family="monospace" font-size="9.5" font-weight="700">01 · PROPOSAL</text>
+  <rect x="86" y="160" width="174" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="98" y="182" fill="#0f172a" font-family="Arial, sans-serif" font-size="11.5" font-weight="700">Spring Boot Workshop</text>
+  <text x="98" y="200" fill="#64748b" font-family="monospace" font-size="9">Faculty Submitted</text>
+  <rect x="86" y="228" width="174" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="98" y="250" fill="#0f172a" font-family="Arial, sans-serif" font-size="11.5" font-weight="700">DSA Bootcamp FDP</text>
+  <text x="98" y="268" fill="#64748b" font-family="monospace" font-size="9">Admin Review</text>
+
+  <rect x="295" y="118" width="210" height="266" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="313" y="144" fill="#475569" font-family="monospace" font-size="9.5" font-weight="700">02 · REGISTRATION</text>
+  <rect x="313" y="160" width="174" height="84" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="325" y="184" fill="#0f172a" font-family="Arial, sans-serif" font-size="11.5" font-weight="700">Capacity + Waitlist</text>
+  <rect x="325" y="198" width="150" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="325" y="198" width="126" height="8" rx="4" fill="#0f172a"/>
+  <text x="325" y="226" fill="#16a34a" font-family="monospace" font-size="9.5">ROLE-BASED ACCESS</text>
+
+  <rect x="522" y="118" width="210" height="266" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="540" y="144" fill="#475569" font-family="monospace" font-size="9.5" font-weight="700">03 · CERTIFICATES</text>
+  <rect x="540" y="160" width="174" height="118" rx="8" fill="#1e293b"/>
+  <rect x="556" y="180" width="60" height="6" rx="3" fill="#f59e0b"/>
+  <rect x="556" y="198" width="142" height="10" rx="3" fill="#e2e8f0"/>
+  <rect x="556" y="218" width="110" height="6" rx="3" fill="#94a3b8"/>
+  <text x="556" y="258" fill="#34d399" font-family="monospace" font-size="9.5">PDFKIT AUTO-EXPORT</text>
+</svg>

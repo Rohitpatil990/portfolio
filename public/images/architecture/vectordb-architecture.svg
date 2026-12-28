@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+  <title id="title">VectorDB-Java search and retrieval architecture</title>
+  <desc id="desc">Two paths in the Java server: demo vectors are searched by HNSW, KD-Tree, or brute force; documents are chunked, embedded with Ollama, indexed in HNSW, retrieved for a question, and sent to local Ollama generation.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#0b1930"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bbce8" stroke-opacity=".045"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#56d6e8"/></marker>
+  </defs>
+  <rect width="1200" height="540" rx="16" fill="url(#bg)"/><rect width="1200" height="540" rx="16" fill="url(#grid)"/>
+  <text x="40" y="50" fill="#8fb5dc" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">VECTORDB-JAVA / SEARCH + LOCAL RAG</text>
+  <text x="40" y="78" fill="#7189a6" font-family="Arial,sans-serif" font-size="12">ONE JAVA SERVER · TWO DISTINCT DATA PATHS · OLLAMA RUNS LOCALLY</text>
+  <g font-family="Arial,sans-serif">
+    <text x="42" y="124" fill="#8fc7ff" font-size="12" letter-spacing="1.5">DEMO VECTOR SEARCH</text>
+    <rect x="40" y="144" width="176" height="82" rx="10" fill="#0c1c30" stroke="#2d5a89"/>
+    <text x="58" y="176" fill="#eef5ff" font-size="16" font-weight="700">Query vector</text><text x="58" y="201" fill="#9db1ca" font-size="12">REST / browser UI</text>
+    <rect x="292" y="144" width="300" height="82" rx="10" fill="#0c1c30" stroke="#397df5"/>
+    <text x="316" y="176" fill="#eef5ff" font-size="16" font-weight="700">Java search engine</text><text x="316" y="201" fill="#9db1ca" font-size="12">HNSW · KD-Tree · brute force</text>
+    <rect x="668" y="144" width="196" height="82" rx="10" fill="#0c1c30" stroke="#2d5a89"/>
+    <text x="690" y="176" fill="#eef5ff" font-size="16" font-weight="700">Nearest neighbors</text><text x="690" y="201" fill="#9db1ca" font-size="12">Metric + ranked results</text>
+    <path d="M218 185h68m-10-8 10 8-10 8M594 185h68m-10-8 10 8-10 8" fill="none" stroke="#56d6e8" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M40 266h824" stroke="#29415f"/>
+    <text x="42" y="306" fill="#8fc7ff" font-size="12" letter-spacing="1.5">DOCUMENT RETRIEVAL + GENERATION</text>
+    <rect x="40" y="328" width="170" height="92" rx="10" fill="#0c1c30" stroke="#2d5a89"/>
+    <text x="58" y="362" fill="#eef5ff" font-size="15" font-weight="700">Text + question</text><text x="58" y="389" fill="#9db1ca" font-size="12">250-word chunks</text>
+    <rect x="252" y="328" width="170" height="92" rx="10" fill="#0c1c30" stroke="#2d5a89"/>
+    <text x="270" y="362" fill="#eef5ff" font-size="15" font-weight="700">Ollama embed</text><text x="270" y="389" fill="#9db1ca" font-size="12">nomic-embed-text · 768D</text>
+    <rect x="464" y="328" width="170" height="92" rx="10" fill="#0c1c30" stroke="#397df5"/>
+    <text x="482" y="362" fill="#eef5ff" font-size="15" font-weight="700">DocumentDB</text><text x="482" y="389" fill="#9db1ca" font-size="12">HNSW index + retrieval</text>
+    <rect x="676" y="328" width="188" height="92" rx="10" fill="#0c1c30" stroke="#2d5a89"/>
+    <text x="694" y="362" fill="#eef5ff" font-size="15" font-weight="700">Ollama generate</text><text x="694" y="389" fill="#9db1ca" font-size="12">llama3.2 · retrieved context</text>
+    <path d="M212 374h34m-10-8 10 8-10 8M424 374h34m-10-8 10 8-10 8M636 374h34m-10-8 10 8-10 8" fill="none" stroke="#56d6e8" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M759 422v38H124v-38" fill="none" stroke="#397df5" stroke-opacity=".75" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="382" y="480" fill="#7189a6" font-size="12">Answer with retrieved context</text>
+    <rect x="930" y="144" width="230" height="276" rx="12" fill="#0b1a2c" stroke="#397df5"/>
+    <text x="954" y="180" fill="#8fc7ff" font-size="12" letter-spacing="1.5">JAVA REST API</text>
+    <text x="954" y="216" fill="#eef5ff" font-size="17" font-weight="700">Local application</text>
+    <path d="M954 234h180" stroke="#2b4969"/>
+    <text x="954" y="268" fill="#b2c5dc" font-size="13">Search + benchmark</text>
+    <text x="954" y="296" fill="#b2c5dc" font-size="13">Document insert + list</text>
+    <text x="954" y="324" fill="#b2c5dc" font-size="13">Ask + generated answer</text>
+    <text x="954" y="374" fill="#7189a6" font-size="12">Browser UI · localhost:8080</text>
+    <path d="M866 185h56m-10-8 10 8-10 8M866 374h56m-10-8 10 8-10 8" fill="none" stroke="#56d6e8" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+</svg>

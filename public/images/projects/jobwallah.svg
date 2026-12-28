@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="JobWallah application preview">
+  <defs>
+    <linearGradient id="bg-jw" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f4f6"/>
+      <stop offset="100%" stop-color="#e5e7eb"/>
+    </linearGradient>
+    <linearGradient id="acc-jw" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-jw)"/>
+  <!-- Browser window frame -->
+  <rect x="42" y="34" width="716" height="382" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <rect x="42" y="34" width="716" height="38" rx="12" fill="#f9fafb"/>
+  <rect x="42" y="60" width="716" height="12" fill="#f9fafb"/>
+  <line x1="42" y1="72" x2="758" y2="72" stroke="#e5e7eb"/>
+  <circle cx="64" cy="53" r="5" fill="#ef4444"/>
+  <circle cx="80" cy="53" r="5" fill="#f59e0b"/>
+  <circle cx="96" cy="53" r="5" fill="#22c55e"/>
+  <rect x="130" y="43" width="260" height="20" rx="6" fill="#eef2f6"/>
+  <text x="144" y="57" fill="#6b7280" font-family="monospace" font-size="10">jobwallah.app / dashboard</text>
+  <!-- Sidebar -->
+  <rect x="42" y="72" width="166" height="344" fill="#111827"/>
+  <text x="64" y="106" fill="#ffffff" font-family="Arial, sans-serif" font-size="15" font-weight="700">JobWallah</text>
+  <rect x="58" y="126" width="134" height="30" rx="6" fill="#1f2937"/>
+  <text x="72" y="145" fill="#f9fafb" font-family="Arial, sans-serif" font-size="11" font-weight="600">Applications</text>
+  <text x="72" y="178" fill="#9ca3af" font-family="Arial, sans-serif" font-size="11">Resume Builder</text>
+  <text x="72" y="206" fill="#9ca3af" font-family="Arial, sans-serif" font-size="11">Google Jobs Search</text>
+  <text x="72" y="234" fill="#9ca3af" font-family="Arial, sans-serif" font-size="11">AI Match Check</text>
+  <text x="72" y="262" fill="#9ca3af" font-family="Arial, sans-serif" font-size="11">Reminders</text>
+  <rect x="58" y="346" width="134" height="48" rx="8" fill="#1f2937"/>
+  <text x="70" y="366" fill="#9ca3af" font-family="monospace" font-size="9">BACKEND TESTS</text>
+  <text x="70" y="384" fill="#34d399" font-family="monospace" font-size="13" font-weight="700">27 / 27 PASS</text>
+  <!-- Main panel -->
+  <text x="232" y="108" fill="#111827" font-family="Arial, sans-serif" font-size="17" font-weight="700">Career Pipeline</text>
+  <rect x="614" y="88" width="120" height="28" rx="6" fill="#111827"/>
+  <text x="674" y="106" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="10.5" font-weight="600">Export PDF</text>
+  <!-- Metric cards -->
+  <rect x="232" y="130" width="158" height="72" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="248" y="152" fill="#6b7280" font-family="monospace" font-size="9">FLYWAY SCHEMA</text>
+  <text x="248" y="182" fill="#111827" font-family="Arial, sans-serif" font-size="22" font-weight="700">10 Tables</text>
+  <rect x="404" y="130" width="158" height="72" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="420" y="152" fill="#6b7280" font-family="monospace" font-size="9">RUNTIME STACK</text>
+  <text x="420" y="182" fill="#111827" font-family="Arial, sans-serif" font-size="20" font-weight="700">Java 21 · Boot</text>
+  <rect x="576" y="130" width="158" height="72" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="592" y="152" fill="#6b7280" font-family="monospace" font-size="9">DATABASE</text>
+  <text x="592" y="182" fill="#111827" font-family="Arial, sans-serif" font-size="20" font-weight="700">MySQL / TiDB</text>
+  <!-- Table rows -->
+  <rect x="232" y="220" width="502" height="174" rx="10" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="248" y="244" fill="#6b7280" font-family="monospace" font-size="9.5" font-weight="700">ACTIVE ARCHITECTURE LAYERS</text>
+  <line x1="232" y1="254" x2="734" y2="254" stroke="#f3f4f6"/>
+  <text x="248" y="280" fill="#111827" font-family="Arial, sans-serif" font-size="12" font-weight="600">REST API + HttpOnly JWT Auth</text>
+  <rect x="610" y="266" width="106" height="20" rx="10" fill="#dcfce7"/>
+  <text x="663" y="280" text-anchor="middle" fill="#166534" font-family="monospace" font-size="9.5">OWNER-SCOPED</text>
+  <line x1="248" y1="296" x2="718" y2="296" stroke="#f3f4f6"/>
+  <text x="248" y="322" fill="#111827" font-family="Arial, sans-serif" font-size="12" font-weight="600">PDFBox + Gemini Schema Validation</text>
+  <rect x="610" y="308" width="106" height="20" rx="10" fill="#fef3c7"/>
+  <text x="663" y="322" text-anchor="middle" fill="#92400e" font-family="monospace" font-size="9.5">VALIDATED</text>
+  <line x1="248" y1="338" x2="718" y2="338" stroke="#f3f4f6"/>
+  <text x="248" y="364" fill="#111827" font-family="Arial, sans-serif" font-size="12" font-weight="600">SerpAPI Jobs + Quota Enforcement</text>
+  <rect x="610" y="350" width="106" height="20" rx="10" fill="#dbeafe"/>
+  <text x="663" y="364" text-anchor="middle" fill="#1e40af" font-family="monospace" font-size="9.5">HTTPS-ONLY</text>
+</svg>

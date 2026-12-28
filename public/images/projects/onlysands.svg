@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-labelledby="title desc">
+  <title id="title">OnlySands</title>
+  <desc id="desc">Sand-grain samples, measurement bars, location, and a sensor signal.</desc>
+  <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9bbce8" stroke-opacity=".06"/></pattern><linearGradient id="b" x2="1" y2="1"><stop stop-color="#081321"/><stop offset="1" stop-color="#102440"/></linearGradient></defs>
+  <rect width="640" height="280" rx="14" fill="url(#b)"/><rect width="640" height="280" rx="14" fill="url(#g)"/><path d="M34 34H606" stroke="#56d6e8" stroke-opacity=".4"/>
+  <text x="36" y="62" fill="#78a1c8" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">04 / FIELD DATA</text>
+  <text x="36" y="222" fill="#eef5ff" font-family="Arial,sans-serif" font-size="26" font-weight="700">OnlySands</text>
+  <text x="36" y="248" fill="#9db1ca" font-family="Arial,sans-serif" font-size="13">Samples  ·  grain metrics  ·  sensor events</text>
+  <rect x="374" y="76" width="188" height="144" rx="12" fill="#0b1a2c" stroke="#2d567d"/>
+  <text x="394" y="101" fill="#8ca7c5" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">SAMPLE / 041</text>
+  <g fill="#56d6e8" fill-opacity=".72"><circle cx="402" cy="130" r="4"/><circle cx="418" cy="143" r="6"/><circle cx="434" cy="124" r="3"/><circle cx="447" cy="145" r="4"/><circle cx="462" cy="129" r="5"/><circle cx="477" cy="144" r="3"/></g>
+  <path d="M394 170h140" stroke="#244867"/><text x="394" y="190" fill="#aac0d9" font-family="Arial,sans-serif" font-size="11">D-50</text><path d="M431 186h73" stroke="#397df5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M531 125c15-19 27-16 34 0s15 18 27 1" transform="translate(-14 92)" fill="none" stroke="#56d6e8" stroke-width="2"/>
+  <path d="M548 114c-8 0-14 6-14 14 0 11 14 24 14 24s14-13 14-24c0-8-6-14-14-14zm0 19a5 5 0 1 1 0-10 5 5 0 0 1 0 10z" fill="#397df5"/>
+</svg>

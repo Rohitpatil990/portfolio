@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="VectorDB-Java semantic search preview">
+  <rect width="800" height="450" fill="#101114"/>
+  <rect x="40" y="34" width="720" height="382" rx="12" fill="#17191f" stroke="#2c313d" stroke-width="1.5"/>
+  <text x="66" y="72" fill="#f4f4f5" font-family="Arial, sans-serif" font-size="18" font-weight="700">VectorDB-Java</text>
+  <text x="66" y="92" fill="#9ca3af" font-family="monospace" font-size="10">HNSW · KD-Tree · Brute Force · Local Ollama RAG</text>
+  <!-- Scatter plot card -->
+  <rect x="66" y="114" width="380" height="270" rx="10" fill="#111318" stroke="#262a35"/>
+  <text x="84" y="138" fill="#6b7280" font-family="monospace" font-size="9.5">2D PCA SEMANTIC CLUSTERS</text>
+  <!-- Graph edges -->
+  <g stroke="#3f4658" stroke-width="1.2">
+    <path d="M150 220 L210 185 L260 220 L210 265 Z"/>
+    <path d="M310 190 L370 175 L395 235 L340 250 Z"/>
+    <path d="M260 220 L310 190"/>
+    <path d="M170 320 L230 335 L280 300 L225 290 Z"/>
+  </g>
+  <!-- Cluster dots -->
+  <g>
+    <circle cx="150" cy="220" r="8" fill="#60a5fa"/><circle cx="210" cy="185" r="7" fill="#60a5fa"/>
+    <circle cx="260" cy="220" r="9" fill="#93c5fd"/><circle cx="210" cy="265" r="7" fill="#60a5fa"/>
+    <circle cx="310" cy="190" r="8" fill="#f59e0b"/><circle cx="370" cy="175" r="7" fill="#f59e0b"/>
+    <circle cx="395" cy="235" r="8" fill="#fbbf24"/><circle cx="340" cy="250" r="7" fill="#f59e0b"/>
+    <circle cx="170" cy="320" r="8" fill="#34d399"/><circle cx="230" cy="335" r="7" fill="#34d399"/>
+    <circle cx="280" cy="300" r="8" fill="#6ee7b7"/><circle cx="225" cy="290" r="6" fill="#34d399"/>
+  </g>
+  <!-- Right algorithm comparison cards -->
+  <rect x="468" y="114" width="266" height="82" rx="10" fill="#1e222b" stroke="#3b82f6"/>
+  <text x="486" y="140" fill="#93c5fd" font-family="monospace" font-size="9.5">INDEX</text>
+  <text x="486" y="166" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="700">HNSW Graph</text>
+  <text x="486" y="184" fill="#9ca3af" font-family="monospace" font-size="9.5">Multi-layer · O(log N) lookup</text>
+
+  <rect x="468" y="208" width="266" height="82" rx="10" fill="#1e222b" stroke="#2c313d"/>
+  <text x="486" y="234" fill="#fbbf24" font-family="monospace" font-size="9.5">BENCHMARK</text>
+  <text x="486" y="260" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="700">KD-Tree &amp; Brute Force</text>
+  <text x="486" y="278" fill="#9ca3af" font-family="monospace" font-size="9.5">Cosine · Euclidean · Manhattan</text>
+
+  <rect x="468" y="302" width="266" height="82" rx="10" fill="#1e222b" stroke="#2c313d"/>
+  <text x="486" y="328" fill="#34d399" font-family="monospace" font-size="9.5">LOCAL RAG PIPELINE</text>
+  <text x="486" y="354" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="700">Ollama 768D Embed</text>
+  <text x="486" y="372" fill="#9ca3af" font-family="monospace" font-size="9.5">nomic-embed-text → llama3.2</text>
+</svg>

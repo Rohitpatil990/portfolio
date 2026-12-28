@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="UPI Mesh Pro distributed payment ingestion preview">
+  <defs>
+    <linearGradient id="bg-um" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071120"/>
+      <stop offset="100%" stop-color="#0f2340"/>
+    </linearGradient>
+    <pattern id="grid-um" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#60a5fa" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-um)"/>
+  <rect width="800" height="450" fill="url(#grid-um)"/>
+  <!-- Header bar -->
+  <rect x="40" y="34" width="720" height="50" rx="10" fill="#0d1b32" stroke="#1e3a5f"/>
+  <circle cx="66" cy="59" r="6" fill="#38bdf8"/>
+  <text x="84" y="64" fill="#f0f9ff" font-family="Arial, sans-serif" font-size="15" font-weight="700">UPI Mesh Pro</text>
+  <text x="200" y="64" fill="#7dd3fc" font-family="monospace" font-size="10">SIMULATED RELAY INGESTION</text>
+  <rect x="614" y="47" width="128" height="24" rx="12" fill="#0c4a6e" stroke="#38bdf8"/>
+  <text x="678" y="63" text-anchor="middle" fill="#e0f2fe" font-family="monospace" font-size="9.5">K8S · PROMETHEUS</text>
+  <!-- Topology stage -->
+  <rect x="40" y="102" width="460" height="218" rx="12" fill="#0a1628" stroke="#1e3a5f"/>
+  <text x="62" y="128" fill="#93c5fd" font-family="monospace" font-size="9.5">3 CONCURRENT SIMULATED BRIDGE NODES</text>
+  <g stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.65" fill="none">
+    <path d="M120 202 L265 162 L416 208"/>
+    <path d="M120 202 L265 256 L416 208"/>
+    <path d="M265 162 L265 256"/>
+  </g>
+  <g font-family="monospace" font-size="9" text-anchor="middle">
+    <rect x="74" y="182" width="92" height="40" rx="8" fill="#102a49" stroke="#38bdf8"/>
+    <text x="120" y="200" fill="#e0f2fe">SENDER</text>
+    <text x="120" y="213" fill="#7dd3fc">AES-256-GCM</text>
+    <rect x="218" y="140" width="94" height="40" rx="8" fill="#102a49" stroke="#60a5fa"/>
+    <text x="265" y="158" fill="#e0f2fe">BRIDGE A</text>
+    <text x="265" y="171" fill="#7dd3fc">RSA-OAEP</text>
+    <rect x="218" y="236" width="94" height="40" rx="8" fill="#102a49" stroke="#60a5fa"/>
+    <text x="265" y="254" fill="#e0f2fe">BRIDGE B</text>
+    <text x="265" y="267" fill="#7dd3fc">RETRY ×5</text>
+    <rect x="366" y="186" width="104" height="44" rx="8" fill="#064e3b" stroke="#34d399"/>
+    <text x="418" y="205" fill="#ecfdf5">LEDGER DB</text>
+    <text x="418" y="219" fill="#6ee7b7">SHA-256 UNIQUE</text>
+  </g>
+  <!-- Right metrics panel -->
+  <rect x="520" y="102" width="240" height="218" rx="12" fill="#0d1b32" stroke="#1e3a5f"/>
+  <text x="540" y="130" fill="#93c5fd" font-family="monospace" font-size="9.5">SETTLEMENT GUARDS</text>
+  <rect x="540" y="148" width="200" height="44" rx="8" fill="#112442"/>
+  <text x="554" y="167" fill="#94a3b8" font-family="monospace" font-size="8.5">IDEMPOTENCY KEY</text>
+  <text x="554" y="183" fill="#34d399" font-family="monospace" font-size="11" font-weight="700">UNIQUE CONSTRAINT</text>
+  <rect x="540" y="202" width="200" height="44" rx="8" fill="#112442"/>
+  <text x="554" y="221" fill="#94a3b8" font-family="monospace" font-size="8.5">LOCK ORDERING</text>
+  <text x="554" y="237" fill="#fbbf24" font-family="monospace" font-size="11" font-weight="700">OPTIMISTIC LOCKING</text>
+  <rect x="540" y="256" width="200" height="44" rx="8" fill="#112442"/>
+  <text x="554" y="275" fill="#94a3b8" font-family="monospace" font-size="8.5">RETRY STRATEGY</text>
+  <text x="554" y="291" fill="#7dd3fc" font-family="monospace" font-size="11" font-weight="700">FULL-JITTER BACKOFF</text>
+  <!-- Bottom summary strip -->
+  <rect x="40" y="338" width="720" height="76" rx="12" fill="#0d1b32" stroke="#1e3a5f"/>
+  <g font-family="monospace">
+    <text x="64" y="366" fill="#7dd3fc" font-size="9">STACK</text>
+    <text x="64" y="390" fill="#f0f9ff" font-size="13" font-weight="700">Java 17 · Spring Boot 3.3 · PostgreSQL 16 · React 18 · Docker</text>
+    <text x="620" y="366" fill="#7dd3fc" font-size="9">CONCURRENCY TEST</text>
+    <text x="620" y="390" fill="#34d399" font-size="13" font-weight="700">0 DUPLICATES</text>
+  </g>
+</svg>

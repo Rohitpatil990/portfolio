@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">UPI Mesh Pro packet ingestion and settlement flow</title>
+  <desc id="desc">A conceptual packet path through the backend-simulated mesh to bridge ingestion, idempotency, cryptographic verification, risk checks, transactional settlement, and the PostgreSQL ledger. Native Bluetooth and Wi-Fi Direct transport are not implemented.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#0b1930"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bbce8" stroke-opacity=".045"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#56d6e8"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="16" fill="url(#bg)"/><rect width="1200" height="520" rx="16" fill="url(#grid)"/>
+  <text x="40" y="50" fill="#8fb5dc" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">UPI MESH PRO / PACKET TO LEDGER</text>
+  <text x="40" y="78" fill="#7189a6" font-family="Arial,sans-serif" font-size="12">BACKEND-SIMULATED RELAYS · NO NATIVE BLUETOOTH OR WI-FI DIRECT TRANSPORT</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="40" y="112" width="240" height="104" rx="11" fill="#0c1c30" stroke="#2d5a89"/>
+    <text x="60" y="142" fill="#56d6e8" font-size="12" letter-spacing="1.4">01 / PACKET</text>
+    <text x="60" y="170" fill="#eef5ff" font-size="17" font-weight="700">Signed + encrypted</text>
+    <text x="60" y="194" fill="#9db1ca" font-size="13">AES-GCM payload · RSA-OAEP key</text>
+    <rect x="336" y="112" width="240" height="104" rx="11" fill="#0c1c30" stroke="#2d5a89"/>
+    <text x="356" y="142" fill="#56d6e8" font-size="12" letter-spacing="1.4">02 / MESH SIMULATOR</text>
+    <text x="356" y="170" fill="#eef5ff" font-size="17" font-weight="700">Virtual relay nodes</text>
+    <text x="356" y="194" fill="#9db1ca" font-size="13">Gossip rounds · route handling</text>
+    <rect x="632" y="112" width="240" height="104" rx="11" fill="#0c1c30" stroke="#2d5a89"/>
+    <text x="652" y="142" fill="#56d6e8" font-size="12" letter-spacing="1.4">03 / BRIDGE API</text>
+    <text x="652" y="170" fill="#eef5ff" font-size="17" font-weight="700">Bridge ingestion</text>
+    <text x="652" y="194" fill="#9db1ca" font-size="13">BridgeController → ingestion service</text>
+    <path d="M282 164h48m-10-8 10 8-10 8M578 164h48m-10-8 10 8-10 8" fill="none" stroke="#56d6e8" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="40" y="280" width="240" height="104" rx="11" fill="#0b2031" stroke="#2f7894"/>
+    <text x="60" y="310" fill="#56d6e8" font-size="12" letter-spacing="1.4">04 / DUPLICATE GUARD</text>
+    <text x="60" y="338" fill="#eef5ff" font-size="17" font-weight="700">Atomic idempotency</text>
+    <text x="60" y="362" fill="#9db1ca" font-size="13">Claim packet hash before crypto work</text>
+    <rect x="336" y="280" width="240" height="104" rx="11" fill="#0b2031" stroke="#2f7894"/>
+    <text x="356" y="310" fill="#56d6e8" font-size="12" letter-spacing="1.4">05 / VERIFY + ASSESS</text>
+    <text x="356" y="338" fill="#eef5ff" font-size="17" font-weight="700">Validate, score risk</text>
+    <text x="356" y="362" fill="#9db1ca" font-size="13">Signature · freshness · device trust</text>
+    <rect x="632" y="280" width="240" height="104" rx="11" fill="#0b2031" stroke="#2f7894"/>
+    <text x="652" y="310" fill="#56d6e8" font-size="12" letter-spacing="1.4">06 / SETTLEMENT</text>
+    <text x="652" y="338" fill="#eef5ff" font-size="17" font-weight="700">Transactional ledger</text>
+    <text x="652" y="362" fill="#9db1ca" font-size="13">Locked account update + unique hash</text>
+    <path d="M752 218v28H160v26" fill="none" stroke="#56d6e8" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M282 332h48m-10-8 10 8-10 8M578 332h48m-10-8 10 8-10 8" fill="none" stroke="#56d6e8" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="928" y="112" width="232" height="272" rx="12" fill="#0b1a2c" stroke="#397df5"/>
+    <text x="952" y="146" fill="#8fc7ff" font-size="12" letter-spacing="1.5">PERSISTENCE</text>
+    <text x="952" y="180" fill="#eef5ff" font-size="18" font-weight="700">PostgreSQL</text>
+    <path d="M952 198h184" stroke="#2b4969"/>
+    <text x="952" y="230" fill="#b2c5dc" font-size="14">Accounts</text>
+    <text x="952" y="258" fill="#b2c5dc" font-size="14">Transactions</text>
+    <text x="952" y="286" fill="#b2c5dc" font-size="14">Fraud events</text>
+    <text x="952" y="314" fill="#b2c5dc" font-size="14">Retry queue</text>
+    <text x="952" y="352" fill="#7189a6" font-size="12">Unique packet-hash constraint</text>
+    <path d="M874 332h45m-10-8 10 8-10 8" fill="none" stroke="#56d6e8" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+  <text x="40" y="455" fill="#748ca8" font-family="Arial,sans-serif" font-size="12">Duplicate claims stop early; the database uniqueness constraint remains the final settlement guard.</text>
+</svg>
