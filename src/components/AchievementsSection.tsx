@@ -1,8 +1,11 @@
 import { achievements, type AchievementEntry } from '../data/portfolio'
 
-function AchievementCard({ item }: { item: AchievementEntry }) {
+function AchievementCard({ item, isClone = false }: { item: AchievementEntry; isClone?: boolean }) {
   return (
-    <article className={`drift-card drift-card--${item.theme}`}>
+    <article
+      className={`drift-card drift-card--${item.theme}${isClone ? ' drift-clone' : ''}`}
+      aria-hidden={isClone || undefined}
+    >
       <span className="drift-card-stat">{item.stat}</span>
       <div>
         <h3 className="drift-card-title">{item.title}</h3>
@@ -34,18 +37,25 @@ export function AchievementsSection() {
           </p>
         </div>
 
+        {/* Desktop: 2-column drifting marquee. Mobile: single unique list (clones hidden). */}
         <div className="drift-wall" aria-label="Achievements">
           <div className="drift-col drift-col--up">
             <div className="drift-col-track">
-              {[...leftCol, ...leftCol].map((item, idx) => (
-                <AchievementCard key={`${item.id}-${idx}`} item={item} />
+              {leftCol.map((item) => (
+                <AchievementCard key={item.id} item={item} />
+              ))}
+              {leftCol.map((item) => (
+                <AchievementCard key={`${item.id}-clone`} item={item} isClone />
               ))}
             </div>
           </div>
           <div className="drift-col drift-col--down">
             <div className="drift-col-track">
-              {[...rightCol, ...rightCol].map((item, idx) => (
-                <AchievementCard key={`${item.id}-${idx}`} item={item} />
+              {rightCol.map((item) => (
+                <AchievementCard key={item.id} item={item} />
+              ))}
+              {rightCol.map((item) => (
+                <AchievementCard key={`${item.id}-clone`} item={item} isClone />
               ))}
             </div>
           </div>

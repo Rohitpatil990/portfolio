@@ -22,7 +22,7 @@ export function ExperienceSection() {
                 key={entry.organisation}
                 className={`spine-row${alignRight ? ' is-right' : ' is-left'}`}
               >
-                <div className="spine-col spine-col--left">
+                <div className={`spine-col spine-col--left${alignRight ? ' spine-date-col' : ' spine-info-col'}`}>
                   {alignRight ? (
                     <div className="spine-date-block">
                       <span className="eyebrow">TIMELINE</span>
@@ -51,7 +51,7 @@ export function ExperienceSection() {
                   <span className="spine-node" />
                 </div>
 
-                <div className="spine-col spine-col--right">
+                <div className={`spine-col spine-col--right${alignRight ? ' spine-info-col' : ' spine-date-col'}`}>
                   {alignRight ? (
                     <div className="spine-info-block">
                       <h3>{entry.role}</h3>

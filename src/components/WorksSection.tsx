@@ -54,7 +54,7 @@ export function WorksSection({ onSelectProject }: WorksSectionProps) {
               Works
             </h2>
             <p className="section-eyebrow">
-              Hover over the skyline to explore. Click for details.
+              Select a project to explore engineering details.
             </p>
           </div>
 
@@ -79,111 +79,135 @@ export function WorksSection({ onSelectProject }: WorksSectionProps) {
       </div>
 
       {viewMode === 'skyline' ? (
-        <div className="skyline-stage" onMouseLeave={() => setHoveredIdx(null)}>
-          {hoveredProject && (
-            <div
-              className="skyline-preview-card"
-              style={{ left: `${previewLeftPct}%` }}
-              aria-live="polite"
+        <>
+          <div className="skyline-stage" onMouseLeave={() => setHoveredIdx(null)}>
+            {hoveredProject && (
+              <div
+                className="skyline-preview-card"
+                style={{ left: `${previewLeftPct}%` }}
+                aria-live="polite"
+              >
+                <div className="skyline-preview-img">
+                  <img src={hoveredProject.thumbnail} alt="" />
+                </div>
+                <div className="skyline-preview-meta">
+                  <span className="skyline-preview-idx">
+                    {hoveredProject.index} · {hoveredProject.category}
+                  </span>
+                  <strong>{hoveredProject.name}</strong>
+                  <p>{hoveredProject.summary}</p>
+                </div>
+              </div>
+            )}
+
+            <svg
+              viewBox="0 0 1440 310"
+              className="skyline-svg"
+              preserveAspectRatio="xMidYMax slice"
+              role="group"
+              aria-label="Interactive project skyline"
             >
-              <div className="skyline-preview-img">
-                <img src={hoveredProject.thumbnail} alt="" />
-              </div>
-              <div className="skyline-preview-meta">
-                <span className="skyline-preview-idx">
-                  {hoveredProject.index} · {hoveredProject.category}
-                </span>
-                <strong>{hoveredProject.name}</strong>
-                <p>{hoveredProject.summary}</p>
-              </div>
-            </div>
-          )}
+              <g fill="#192536">
+                {SILHOUETTE_TOWERS.map(([x, w, h], i) => (
+                  <rect key={i} x={x} y={310 - h} width={w} height={h} />
+                ))}
+                <rect x="0" y="294" width="1440" height="16" fill="#0d1624" />
+              </g>
 
-          <svg
-            viewBox="0 0 1440 310"
-            className="skyline-svg"
-            preserveAspectRatio="xMidYMax slice"
-            role="group"
-            aria-label="Interactive project skyline"
-          >
-            <g fill="#192536">
-              {SILHOUETTE_TOWERS.map(([x, w, h], i) => (
-                <rect key={i} x={x} y={310 - h} width={w} height={h} />
-              ))}
-              <rect x="0" y="294" width="1440" height="16" fill="#0d1624" />
-            </g>
-
-            {SKYLINE_BUILDINGS.map((b) => {
-              const project = projects[b.projectIdx]
-              if (!project) return null
-              const isActive = hoveredIdx === b.projectIdx
-              const y = 304 - b.h
-              return (
-                <g
-                  key={project.slug}
-                  className={`skyline-tower${isActive ? ' is-active' : ''}`}
-                  role="button"
-                  tabIndex={0}
-                  aria-label={`Open ${project.name} project details`}
-                  onMouseEnter={() => setHoveredIdx(b.projectIdx)}
-                  onFocus={() => setHoveredIdx(b.projectIdx)}
-                  onClick={() => onSelectProject(project)}
-                  onKeyDown={(e) => {
-                    if (e.key === 'Enter' || e.key === ' ') {
-                      e.preventDefault()
-                      onSelectProject(project)
-                    }
-                  }}
-                >
-                  <rect
-                    x={b.x}
-                    y={y}
-                    width={b.w}
-                    height={b.h}
-                    fill={isActive ? '#060606' : '#132033'}
-                    stroke={isActive ? '#ff6e48' : '#24354f'}
-                    strokeWidth={isActive ? 2 : 1}
-                  />
-                  <rect
-                    x={b.x + b.w * 0.42}
-                    y={y - 16}
-                    width={b.w * 0.16}
-                    height={16}
-                    fill={isActive ? '#ff6e48' : '#132033'}
-                  />
-                  {[0, 1, 2, 3].map((row) =>
-                    [0, 1, 2].map((col) => (
-                      <rect
-                        key={`${row}-${col}`}
-                        x={b.x + 28 + col * ((b.w - 72) / 2)}
-                        y={y + 24 + row * 28}
-                        width={16}
-                        height={10}
-                        rx={1}
-                        fill={
-                          isActive
-                            ? (row + col) % 2 === 0
-                              ? '#ffd08a'
-                              : '#ff8a65'
-                            : 'rgba(180,205,235,0.16)'
-                        }
-                      />
-                    )),
-                  )}
-                  <text
-                    x={b.x + b.w / 2}
-                    y={280}
-                    textAnchor="middle"
-                    className="skyline-tower-label"
-                    fill={isActive ? '#ffffff' : 'rgba(255,255,255,0.78)'}
+              {SKYLINE_BUILDINGS.map((b) => {
+                const project = projects[b.projectIdx]
+                if (!project) return null
+                const isActive = hoveredIdx === b.projectIdx
+                const y = 304 - b.h
+                return (
+                  <g
+                    key={project.slug}
+                    className={`skyline-tower${isActive ? ' is-active' : ''}`}
+                    role="button"
+                    tabIndex={0}
+                    aria-label={`Open ${project.name} project details`}
+                    onMouseEnter={() => setHoveredIdx(b.projectIdx)}
+                    onFocus={() => setHoveredIdx(b.projectIdx)}
+                    onClick={() => onSelectProject(project)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault()
+                        onSelectProject(project)
+                      }
+                    }}
                   >
-                    {project.shortLabel}
-                  </text>
-                </g>
-              )
-            })}
-          </svg>
-        </div>
+                    <rect
+                      x={b.x}
+                      y={y}
+                      width={b.w}
+                      height={b.h}
+                      fill={isActive ? '#060606' : '#132033'}
+                      stroke={isActive ? '#ff6e48' : '#24354f'}
+                      strokeWidth={isActive ? 2 : 1}
+                    />
+                    <rect
+                      x={b.x + b.w * 0.42}
+                      y={y - 16}
+                      width={b.w * 0.16}
+                      height={16}
+                      fill={isActive ? '#ff6e48' : '#132033'}
+                    />
+                    {[0, 1, 2, 3].map((row) =>
+                      [0, 1, 2].map((col) => (
+                        <rect
+                          key={`${row}-${col}`}
+                          x={b.x + 28 + col * ((b.w - 72) / 2)}
+                          y={y + 24 + row * 28}
+                          width={16}
+                          height={10}
+                          rx={1}
+                          fill={
+                            isActive
+                              ? (row + col) % 2 === 0
+                                ? '#ffd08a'
+                                : '#ff8a65'
+                              : 'rgba(180,205,235,0.16)'
+                          }
+                        />
+                      )),
+                    )}
+                    <text
+                      x={b.x + b.w / 2}
+                      y={280}
+                      textAnchor="middle"
+                      className="skyline-tower-label"
+                      fill={isActive ? '#ffffff' : 'rgba(255,255,255,0.78)'}
+                    >
+                      {project.shortLabel}
+                    </text>
+                  </g>
+                )
+              })}
+            </svg>
+          </div>
+
+          {/* Mobile-only clean card list so all 6 projects are reachable without cropping */}
+          <div className="section-shell mobile-works-list" aria-label="Selected projects">
+            {projects.map((project) => (
+              <button
+                key={project.slug}
+                type="button"
+                className="mobile-work-card"
+                onClick={() => onSelectProject(project)}
+              >
+                <div className="mobile-work-thumb">
+                  <img src={project.thumbnail} alt="" loading="lazy" />
+                </div>
+                <div className="mobile-work-info">
+                  <span className="eyebrow">{project.index} · {project.category}</span>
+                  <strong>{project.name}</strong>
+                  <small>{project.summary}</small>
+                </div>
+                <ArrowUpRight size={16} aria-hidden="true" className="mobile-work-arrow" />
+              </button>
+            ))}
+          </div>
+        </>
       ) : (
         <div className="section-shell">
           <div className="works-index">
